@@ -22,7 +22,7 @@ EOT
         v.network_services == null || (alltrue([for x in v.network_services : contains(["amazon-dns"], x)]))
       )
     ])
-    error_message = "must be one of: amazon-dns"
+    error_message = "must be one of: \"amazon-dns\""
   }
 }
 
